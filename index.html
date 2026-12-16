@@ -207,7 +207,7 @@
   @media(max-width:560px){.news-item{flex-direction:column;gap:10px}}
 
   /* ---------- 新刊情報 ---------- */
-  .book{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:40px;align-items:center}
+  .book{display:block}
   @media(max-width:760px){.book{grid-template-columns:1fr}.book-cover{max-width:200px;margin:0 auto;width:100%}}
   .book-cover{
     position:relative;border:3px solid var(--plum);border-radius:24px;overflow:hidden;
@@ -368,12 +368,8 @@
       <h2 id="bookTitle"><span class="en">NEW BOOK</span>新刊情報</h2>
     </div>
     <div class="card book reveal">
-      <figure class="book-cover">
-        <img src="images/A0400.png" alt="くろねこわたぐも サークルカット（憂世いうちゃん二次創作）" width="635" height="903" loading="lazy">
-      </figure>
       <div class="book-info">
         <h3>おやすみのあとに <span class="r18-chip">R-18</span></h3>
-        <p class="catch">配信が終わったあとの、眠れない夜の話。</p>
         <dl class="spec">
           <div><dt>頒布日</dt><dd>2026.12.30（C109・2日目）</dd></div>
           <div><dt>スペース</dt><dd><span class="space-chip">2日目・南1ホール o-02b</span></dd></div>
@@ -382,7 +378,7 @@
           <div><dt>サークル</dt><dd>くろねこわたぐも</dd></div>
           <div><dt>作者</dt><dd>Keita</dd></div>
         </dl>
-        <p class="book-note">※ 表紙・サンプルは準備中です（画像はサークルカット）。最新情報はXでお知らせします。</p>
+        <p class="book-note">※ 表紙・サンプルは準備中です。最新情報はXでお知らせします。</p>
       </div>
     </div>
   </section>
