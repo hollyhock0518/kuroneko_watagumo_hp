@@ -41,7 +41,7 @@
   ::selection{background:var(--pink-deep);color:#fff}
   a{color:inherit}
   :focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:8px}
-  img{max-width:100%;display:block}
+  img{max-width:100%;height:auto;display:block}
 
   /* ---------- 年齢確認 ---------- */
   .age-gate{
@@ -208,7 +208,7 @@
 
   /* ---------- 新刊情報 ---------- */
   .book{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:40px;align-items:center}
-  @media(max-width:760px){.book{grid-template-columns:1fr}.book-cover{max-width:250px;margin:0 auto;width:100%}}
+  @media(max-width:760px){.book{grid-template-columns:1fr}.book-cover{max-width:200px;margin:0 auto;width:100%}}
   .book-cover{
     position:relative;border:3px solid var(--plum);border-radius:24px;overflow:hidden;
     box-shadow:8px 8px 0 rgba(74,43,77,.9);background:var(--sky);
@@ -216,7 +216,7 @@
     transition:transform .3s cubic-bezier(.34,1.6,.64,1);
   }
   .book-cover:hover{transform:rotate(0deg) scale(1.02)}
-  .book-cover img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center}
+  .book-cover img{width:100%;height:auto}
   .book-cover .r18{
     position:absolute;top:14px;right:14px;
     background:var(--plum);color:#fff;border:3px solid #fff;border-radius:999px;
@@ -244,6 +244,12 @@
     padding:1px 16px;font-weight:900;color:var(--plum);
   }
   .book-note{margin-top:18px;font-size:.9rem;opacity:.85}
+  @media(max-width:640px){
+    .spec div{flex-direction:column;gap:2px;padding:10px 2px}
+    .spec dd{text-align:left;white-space:nowrap}
+    .book-info h3{white-space:nowrap}
+    .book-info .catch{white-space:nowrap;font-size:.92rem}
+  }
 
   /* ---------- リンク ---------- */
   .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
@@ -370,7 +376,7 @@
         <h3>おやすみのあとに</h3>
         <p class="catch">配信が終わったあとの、眠れない夜の話。</p>
         <dl class="spec">
-          <div><dt>頒布日</dt><dd>2026年12月30日（コミックマーケット C109）</dd></div>
+          <div><dt>頒布日</dt><dd>2026.12.30（C109・2日目）</dd></div>
           <div><dt>スペース</dt><dd><span class="space-chip">2日目・南1ホール o-02b</span></dd></div>
           <div><dt>価格</dt><dd class="price">200円</dd></div>
           <div><dt>対象</dt><dd>成人向け（18歳以上）</dd></div>
